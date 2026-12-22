@@ -2,46 +2,26 @@
 
 # 👨‍💻 About the Developer
 
-\<div align="center">
+<div align="center">
 
 ## Soham Thopate
 
-**Computer Engineering Student | Aspiring Software Developer |**
+**Computer Engineering Student | Aspiring Software Developer | Technology Enthusiast**
 
-\<a href="[https://github.com/sohamthopate](https://github.com/sohamthopate)">   \<img src="[https://img.shields.io/badge/GitHub-Soham%20Thopate-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Soham%20Thopate-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Soham%20Thopate-181717?style=for-the-badge&logo=github)](https://github.com/sohamthopate)
 
-\</div>
-
----
-
-## 💡 Technical Interests
-
-\<div align="center">
-
-`Full Stack Development` • `Web Development` • `React Native` • `Cloud Computing` • `DevOps` • `CI/CD` • `Python` • `JavaScript` • `Database Management` • `Software Engineering`
-
-\</div>
+</div>
 
 ---
 
 ## 🌾 Contribution to KrishiSetu
 
-KrishiSetu represents an effort to use technology to improve agricultural accessibility by connecting farmers directly with customers through a digital marketplace.
+KrishiSetu is a digital agriculture platform developed to connect farmers directly with customers through an online marketplace.
 
-This project provided an opportunity to work on application development, understand real-world software engineering practices, and explore modern technologies.
+Working on this project provided an opportunity to understand real-world application development, collaborate on software engineering tasks, and explore practical technology solutions for the agricultural sector.
 
 ---
 
-\<p align="center">
+<p align="center">
 
-**Connect with me on GitHub**
-
-\<a href="[https://github.com/sohamthopate](https://github.com/sohamthopate)">
-&#x20; \<img src="[https://img.shields.io/badge/Follow%20Me%20on%20GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Follow%20Me%20on%20GitHub-181717?style=for-the-badge\&logo=github)" alt="Follow on GitHub"/>
-\</a>
-
-\<br/>\<br/>
-
-
-
-\</p>
+</p>
